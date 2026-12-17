@@ -1,0 +1,32 @@
+  p {
+        color:cadetblue;
+    }
+    body {
+        background-color: azure;
+    }
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0%;
+    gap: 0;
+    justify-content: center;
+}
+
+.main-nav a {
+    color: cadetblue;
+    text-decoration: none;
+    border-radius: 5;
+    padding: 8px 12px;
+}
+
+.main-nav a:hover {
+    background-color:aqua;
+    color:aliceblue;
+}
+.circle-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
