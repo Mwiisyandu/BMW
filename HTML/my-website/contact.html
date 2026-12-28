@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — BRIDGIT & Co.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <header>
+    <h1>BRIDGIT & Co.</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="https://github.com" target="_blank">Selected Work</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <hr>
+
+ 
+  <main>
+
+    <section>
+      <h2>Let’s start a conversation.</h2>
+      <p>
+        Whether you want to collaborate on health research, discuss ethical AI and policy, or connect around women and children's health tech, feel free to send a note below.
+      </p>
+      <p><strong>Email:</strong> bridgitmw@gmail.com</p>
+      <p><strong>Location:</strong> Nairobi, Kenya</p>
+    </section>
+
+    <hr>
+
+    <section>
+      <h3>Send a Short Message</h3>
+
+      <form action="mailto:hello@bridgitandco.com" method="post" enctype="text/plain">
+        
+        <p>
+          <label for="name">Full Name:</label><br>
+          <input type="text" id="name" name="Name" placeholder="Your full name" required>
+        </p>
+
+        <p>
+          <label for="email">Email Address:</label><br>
+          <input type="email" id="email" name="Email" placeholder="you@example.com" required>
+        </p>
+
+        <p>
+          <label for="phone">Phone Number:</label><br>
+          <input type="tel" id="phone" name="Phone" placeholder="+254 700 000 000">
+        </p>
+
+        <p>
+          <label for="address">Address / City:</label><br>
+          <input type="text" id="address" name="Address" placeholder="e.g. Nairobi, Kenya">
+        </p>
+
+        <p>
+          <label>Best Way to Reach You Back:</label><br>
+          <input type="radio" id="reach-email" name="Preferred Contact" value="Email" checked>
+          <label for="reach-email">Email</label>
+
+          <input type="radio" id="reach-call" name="Preferred Contact" value="Phone Call">
+          <label for="reach-call">Phone Call</label>
+        </p>
+
+        <p>
+          <label for="message">Short Message:</label><br>
+          <textarea id="message" name="Message" rows="5" placeholder="Write your message here..." required></textarea>
+        </p>
+
+        <p>
+          <button type="submit">Send Message</button>
+        </p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <hr>
+
+
+  <footer>
+    <p>&bull; Nairobi, Kenya</p>
+    <p>&copy; 2026 BRIDGIT & Co.</p>
+  </footer>
+
+</body>
+</html>
